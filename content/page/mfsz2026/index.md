@@ -11,12 +11,12 @@ toc: false
 **你好！我是来自日本东京的电子爱好者 kanpapa。**  
 **Hello! I'm kanpapa, a hardware maker & retro-computing enthusiast from Tokyo, Japan.**
 
-欢迎来到我的个人项目主页！作为个人兴趣与技术实验，我平时在东京制作自动驾驶机器人小车、探索边缘AI应用、修复复古计算机硬件，并自己设计定制PCB电路板。很高兴在 Maker Faire Shenzhen 与大家交流！
+欢迎来到我的项目主页！出于个人兴趣与技术实验，我平时在东京制作自动驾驶机器人小车、探索边缘AI应用、修复复古计算机硬件，并自己设计定制PCB电路板。很高兴能在 Maker Faire Shenzhen 与大家交流！
 
 ---
 
 ### 1. 自动驾驶AI机器人小车 / Autonomous AI Robot Cars
-* **项目简介 / Overview**: 我设计和开发搭载边缘AI与手势识别的小型自动驾驶机器人小车，并在东京大田区的创客空间（大田Fab）定期举办面向初学者的电子制作学习会。    
+* **项目简介 / Overview**: 我设计并开发搭载边缘AI与手势识别的小型自动驾驶机器人小车，并在东京大田区的创客空间（大田Fab）定期举办面向初学者的电子制作学习会。    
   ![Arduino Uno Q RobotCar](/2026/09/arduino-uno-q-robot-car-1/uno-q-robot-car-rev01.jpg)
   ![XIAO ESP32S3 Sense RobotCar](/2026/09/otafab-esp32-arduino-robotcar-ai-1/esp32-robotcar-esp32s3-sense-1.jpg)
   ![RDK X3 Roomba Robot](/2024/09/rdk-x3-roomba-controlled-ros2/images/rdk-x3-roomba-camera-up1.jpg)
@@ -39,8 +39,8 @@ toc: false
 
 ---
 
-### 3. 定制PCB及项目所需硬件部件的设计与制作 / Custom Parts Design & Fabrication
-* **项目简介 / Overview**: 我自己动手设计VMEbus扩展与终端等定制PCB，并通过3D打印与激光切割制作固定支架及结构件，个人打造项目所需的各类专用硬件。  
+### 3. 定制PCB与项目所需硬件的设计与制作 / Custom Parts Design & Fabrication
+* **项目简介 / Overview**: 我亲手设计VMEbus扩展卡与终端等定制PCB，并通过3D打印与激光切割制作固定支架及结构件，打造项目所需的各类专用硬件。  
   ![AXPvme P2 Breakout](/2026/07/axpvme-vme-9/axpvme230_p2_dual_front.jpg)
   ![Laser-cut Base plate](/2022/10/roomba-robot-otafab69/images/roomba_simple_base_laser1.jpg)
 * **技术栈 / Tech Stack**: `KiCad` `FreeCAD` `JLCPCB` `3D打印` `激光切割`
