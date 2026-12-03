@@ -1,7 +1,7 @@
 ---
 title: "Hello Maker Faire Shenzhen 2026! — kanpapa's Projects"
 slug: "mfsz2026"
-date: 2026-11-19
+date: 2026-12-01
 hidden: true
 comments: false
 readingTime: false
