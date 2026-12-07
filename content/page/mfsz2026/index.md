@@ -1,7 +1,7 @@
 ---
 title: "Hello Maker Faire Shenzhen 2026! — kanpapa's Projects"
 slug: "mfsz2026"
-date: 2026-12-01
+date: 2026-12-07
 hidden: true
 comments: false
 readingTime: false
@@ -23,6 +23,7 @@ toc: false
 * **技术栈 / Tech Stack**: `Arduino UNO Q` `XIAO ESP32-S3 Sense` `DRV8835` `Edge AI` `FreeCAD` `ROS` `D-Robotics RDK`
 * **相关链接 / Links**:
   * GitHub: [kanpapa/uno-q-robotcar](https://github.com/kanpapa/uno-q-robotcar)
+  * GitHUb: [kanpapa/esp32-robotcar](https://github.com/kanpapa/esp32-robotcar)
   * 技术博客文章 / Blog Posts: [机器人小车相关文章 / Robot Articles](/categories/robot.html)
   * [我用 D-Robotics RDK X3 制作了一个可以跟随人的 Roomba 扫地机器人](/2024/09/rdk-x3-roomba-controlled-ros2.html)
 
