@@ -60,3 +60,5 @@ image: 'civic-center-light-show.jpg'
 昼の火鍋の辛さが少し体調に響いていたので、この日は早めに休むことにしました。
 
 翌日はいよいよMaker Faire Shenzhenです。次回はその様子をまとめます。
+
+次の記事：[深圳に行ってみました #5 Maker Faire Shenzhen](/2026/12/shenzhen-2026-05-maker-faire.html)
