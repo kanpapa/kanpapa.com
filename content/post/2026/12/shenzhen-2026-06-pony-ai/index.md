@@ -7,7 +7,7 @@ categories: [electronics]
 image: 'pony-ai-vehicle.jpg'
 ---
 
-[Maker Faire Shenzhen](/2026/12/shenzhen-2026-05-maker-faire.html)を見たあとは、深圳人才公園へ移動します。移動手段は自動運転タクシーのPony.ai（小馬智行）です。
+[Maker Faire Shenzhen](/2026/12/shenzhen-2026-05-maker-faire.html)を見たあとは、深圳人才公園へ移動します。移動手段は自動運転タクシーの[Pony.ai（小馬智行）](https://pony.ai/)です。
 
 ## Pony.aiを呼ぶ
 
