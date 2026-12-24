@@ -100,3 +100,5 @@ image: 'maker-faire-shenzhen-venue.jpg'
 ## 次は人才公園へ
 
 Maker Faireを後にして、次は深圳人才公園へ向かいます。移動には自動運転タクシーのPony.aiを使う予定です。その様子は次回にまとめます。
+
+次の記事：[深圳に行ってみました #6 自動運転タクシーに乗ってみる](/2026/12/shenzhen-2026-06-pony-ai.html)
