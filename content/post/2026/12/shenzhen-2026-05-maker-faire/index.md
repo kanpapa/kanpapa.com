@@ -33,7 +33,11 @@ image: 'maker-faire-shenzhen-venue.jpg'
 
 ![会場入口の巨大ガイドマップ](mfsz-2026-venue-map.jpg)
 
-「Maker Faire Shenzhen」の看板もありました。会場はここから右手の階段下に展開されていました。
+この看板のQRコードからガイドマップのPDFが参照できました。ぜひお手元でご覧ください。
+
+* [Maker Faire Shenzhen ガイドマップのPDF](https://files.seeedstudio.com/wiki/wiki-platform/Maker-Faire-Shenzhen-2026_Guide_Map.pdf)
+
+会場入口には「Maker Faire Shenzhen」の看板もありました。会場はここから右手の階段下に展開されていました。
 
 ![Maker Faire Shenzhenの看板](mfsz-2026-entrance-sign.jpg)
 
