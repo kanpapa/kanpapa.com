@@ -87,7 +87,7 @@ image: 'huaqiangbei-sunday-morning.jpg'
 
 ## 深圳旅行を終えて
 
-行きたいところにはすべて行けた旅行でした。JLCPCBの工場見学、Maker Faire Shenzhen、Pony.aiの自動運転タクシー、ドローン配送、そして華強北の電気街と、深圳の「未来感」と「カオス」の両方を味わえたと思います。
+行きたいところにはすべて行けた旅行でした。[JLCPCBの工場見学](/2026/12/shenzhen-2026-03-jlcpcb-factory-tour.html)、[福田区市民中心ライトショー](/2026/12/shenzhen-2026-04-book-city-light-show.html)、[Maker Faire Shenzhen](/2026/12/shenzhen-2026-05-maker-faire.html)、[Pony.aiの自動運転タクシー](/2026/12/shenzhen-2026-06-pony-ai.html)、[ドローン配送](/2026/12/shenzhen-2026-07-drone-delivery.html)、そして[華強北の電気街](/2026/12/shenzhen-2026-08-seg-plaza.html)と、深圳の「未来感」と「カオス」の両方を味わえたと思います。
 
 旅の途中で感じたのは、英語は重要だということ、スマホ翻訳は簡潔に伝えないと伝わらないこと、深圳の地下鉄のQRコード読み取りにはコツがいること。そして、みんな親切でした。
 
