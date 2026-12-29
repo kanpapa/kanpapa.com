@@ -144,3 +144,5 @@ SIOボードでは128KB ROMの設定しかできないようです。もとも�
 なお、ELKS稼働中のV53 SIOボードをみるとRUNのLEDが非常に薄く点灯しています。ELKS稼働中はCPUが忙しく動いているようです。
 
 ![ELKS稼働中のV53 SIOボード](v53-vme-system-sio-elks1.jpg)
+
+次の記事：[V53 VMEシステムで遊ぶ #23 モニタが起動しない](/2026/12/v53-vme-system-23-monitor-revival.html)
