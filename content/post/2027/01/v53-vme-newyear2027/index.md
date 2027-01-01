@@ -6,6 +6,7 @@ tags:
   - 'V53'
   - 'DVE-V53'
   - 'VME'
+  - '書き初め'
 categories:
   - 'Retro Computing'
 image: 'v53-newyear2027.jpg'
